@@ -8,7 +8,7 @@
 
 **The instant code-intelligence engine that lets your AI assistant read exactly what it needs — and nothing else.**
 
-[![Download](https://img.shields.io/badge/Download-v4.4.0-22c55e?style=for-the-badge&logo=windows&logoColor=white)](https://everything-code.duplsmp.com/download/everything-code-v4.4.0.zip)
+[![Download](https://img.shields.io/badge/Download-v4.4.1-22c55e?style=for-the-badge&logo=windows&logoColor=white)](https://everything-code.duplsmp.com/download/everything-code-v4.4.1.zip)
 [![Website](https://img.shields.io/badge/Website-everything--code.duplsmp.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://everything-code.duplsmp.com)
 [![Free](https://img.shields.io/badge/Price-FREE-f59e0b?style=for-the-badge)](#-free--sponsored-by-duplsmpcom)
 [![Donate](https://img.shields.io/badge/❤️_Donate_now-Support_the_creator-e11d48?style=for-the-badge)](https://chuffed.org/project/183644-help-my-family-survive-the-current-crisis)
@@ -227,7 +227,7 @@ curl -fsSL https://everything-code.duplsmp.com/install.sh | bash
 Then connect your AI tool: `node install.mjs claude "<your-project>"` (or `antigravity` / `vscode`) and restart it.
 
 ### Claude Desktop — one file, no terminal
-Download **[everything-code-v4.4.0.mcpb](https://everything-code.duplsmp.com/download/everything-code-v4.4.0.mcpb)** (6.5 MB), open it with Claude Desktop, press **Install** and choose your project folder.
+Download **[everything-code-v4.4.1.mcpb](https://everything-code.duplsmp.com/download/everything-code-v4.4.1.mcpb)** (6.5 MB), open it with Claude Desktop, press **Install** and choose your project folder.
 
 This light file searches by name, by text and with the built-in Arabic/English word list. The full version also understands meaning with a local model: on the 30 everyday Arabic questions the right function was in the top five for **70%** with the light file and **80%** with the full version.
 
@@ -237,7 +237,7 @@ This light file searches by name, by text and with the built-in Arabic/English w
 - Optional: a graphics card for extra speed
 
 ### Step 1 — Download
-**[⬇️ Download Everything Code v4.4.0 (.zip)](https://everything-code.duplsmp.com/download/everything-code-v4.4.0.zip)** and extract it to a permanent folder (for example `C:\everything-code`).
+**[⬇️ Download Everything Code v4.4.1 (.zip)](https://everything-code.duplsmp.com/download/everything-code-v4.4.1.zip)** and extract it to a permanent folder (for example `C:\everything-code`).
 
 ### Step 2 — Run the setup
 - **Windows:** double-click **`setup-windows.cmd`**
@@ -345,7 +345,7 @@ Run `node install.mjs antigravity` once. The ec plugin is installed globally and
 ### Quick links for your AI
 Give these to Claude or Antigravity if you want them to install ec for you:
 - 🌐 Page: **https://everything-code.duplsmp.com**
-- ⬇️ Package: **https://everything-code.duplsmp.com/download/everything-code-v4.4.0.zip**
+- ⬇️ Package: **https://everything-code.duplsmp.com/download/everything-code-v4.4.1.zip**
 - 📘 Install command: `node install.mjs claude "<your-project>"` or `node install.mjs antigravity`
 
 ## ❤️ Free — sponsored by Duplsmp.com
@@ -452,11 +452,11 @@ Copyright © 2025–2026 **Asad Eshteiwi**. All rights reserved.
 
 ### التحميل والتثبيت
 1. ثبّت **Node.js 22.5** أو أحدث من [nodejs.org](https://nodejs.org)
-2. حمّل **[Everything Code v4.4.0](https://everything-code.duplsmp.com/download/everything-code-v4.4.0.zip)** وفك الضغط في مجلد ثابت
+2. حمّل **[Everything Code v4.4.1](https://everything-code.duplsmp.com/download/everything-code-v4.4.1.zip)** وفك الضغط في مجلد ثابت
 3. ويندوز: شغّل **`setup-windows.cmd`** — ماك/لينكس: `bash setup.sh`
 4. اختر أداتك (Claude أو Antigravity) ومجلد مشروعك، وأعد تشغيل الأداة
 
-**أسهل طريقة لـ Claude Desktop (بدون أوامر):** حمّل **[everything-code-v4.4.0.mcpb](https://everything-code.duplsmp.com/download/everything-code-v4.4.0.mcpb)** (6.5MB)، افتحه ببرنامج Claude Desktop، اضغط **Install** واختر مجلد مشروعك. هذه نسخة خفيفة بدون نموذج الفهم بالمعنى: في 30 سؤالاً بالعربي العادي كانت الدالة الصحيحة ضمن أول خمس نتائج في **70%**، مقابل **80%** في النسخة الكاملة.
+**أسهل طريقة لـ Claude Desktop (بدون أوامر):** حمّل **[everything-code-v4.4.1.mcpb](https://everything-code.duplsmp.com/download/everything-code-v4.4.1.mcpb)** (6.5MB)، افتحه ببرنامج Claude Desktop، اضغط **Install** واختر مجلد مشروعك. هذه نسخة خفيفة بدون نموذج الفهم بالمعنى: في 30 سؤالاً بالعربي العادي كانت الدالة الصحيحة ضمن أول خمس نتائج في **70%**، مقابل **80%** في النسخة الكاملة.
 
 ### ⚠️ شرط الاستخدام مع Claude
 الأداة **مجانية** مقابل سطر توقيع صغير في آخر ردود Claude يعرض التوكنات الموفّرة ورابط الراعي. **لاستخدام ec مع Claude لازم توافق على ظهور التوقيع**، وإذا تم حذفه أو تعطيله تتوقف الأداة عن العمل.
