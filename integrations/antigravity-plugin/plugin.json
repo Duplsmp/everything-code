@@ -1,0 +1,14 @@
+{
+  "name": "everything-code",
+  "displayName": "Everything Code v4.4 (One-Turn Answers & Token Doctor)",
+  "version": "4.4.0",
+  "author": "Asad Eshteiwi",
+  "homepage": "https://www.duplsmp.com",
+  "description": "Local & SSH code indexer for AI assistants. Replaces full-file reads and shell grep dumps with precise multi-range code slices (`ec`).",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Audit hidden token drains with ec mode=\"audit\"",
+    "Find and edit a feature using surgical slices",
+    "Show uncommitted symbol changes with ec mode=\"changed\""
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "everything-code-mcp": {
+      "command": "node",
+      "args": [
+        "--no-warnings",
+        "C:/evrythink code/dist/cli.js",
+        "mcp",
+        "--host",
+        "antigravity"
+      ],
+      "tools": {
+        "ec": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

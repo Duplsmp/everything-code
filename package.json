@@ -1,0 +1,39 @@
+{
+  "name": "everything-code",
+  "version": "4.4.0",
+  "description": "Everything Code (ec) - instant code intelligence MCP server that saves up to 98% of AI coding tokens on Claude & Antigravity. CPU + GPU accelerated.",
+  "author": "Asad Eshteiwi",
+  "homepage": "https://www.duplsmp.com",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "everything-code": "dist/cli.js",
+    "ecode": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "setup": "node ./install.mjs",
+    "start": "node --no-warnings ./dist/cli.js mcp",
+    "ui": "node --no-warnings ./dist/cli.js ui"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "integrations",
+    "install.mjs",
+    "README.md",
+    "LICENSE",
+    "package-lock.json"
+  ],
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "chokidar": "^4.0.3",
+    "ssh2": "^1.17.0",
+    "typescript": "^5.8.2",
+    "zod": "^4.6.7"
+  }
+}
